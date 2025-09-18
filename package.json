@@ -1,0 +1,22 @@
+{
+  "name": "vertifarm-esp32-integration-test",
+  "version": "1.0.0",
+  "description": "Test script for ESP32 Firebase integration",
+  "main": "test_firebase_integration.js",
+  "scripts": {
+    "test": "node test_firebase_integration.js",
+    "simulate": "node test_firebase_integration.js simulate"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.0"
+  },
+  "keywords": [
+    "esp32",
+    "firebase",
+    "vertifarm",
+    "iot",
+    "watering-system"
+  ],
+  "author": "Vertifarm Team",
+  "license": "MIT"
+}

@@ -1,0 +1,6 @@
+// ... existing code ...
+export default function Customization() {
+  // Removed customization floating button and drawer
+  return null;
+}
+// ... existing code ...
